@@ -4,13 +4,13 @@ This repository contains programming, machine learning, and deep learning assign
 
 ## Assignments
 
-| No. | Assignment | Technologies |
-| :--- | :--- | :--- |
-| 01 | Multiclass Sentiment Analysis | Python, TensorFlow, Keras, KerasTuner |
-| 02 | Abstractive Summarization — Headline Generation (Transformer From Scratch) | Python, TensorFlow, Keras, SentencePiece, Hugging Face Datasets, ROUGE |
+| **No.** | **Assignment**                                                             | **Technologies**                                                       |
+| ------- | -------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| 01      | Multiclass Sentiment Analysis                                              | Python, TensorFlow, Keras, KerasTuner                                  |
+| 02      | Abstractive Summarization — Headline Generation (Transformer From Scratch) | Python, TensorFlow, Keras, SentencePiece, Hugging Face Datasets, ROUGE |
+| 03      | Job Application Multi-Agent System                                         | Python, Google Gemini API, PyPDF, python-dotenv                        |
 
 ## Repository Structure
-
 ```text
 HCL-Assignments/
 ├── README.md
@@ -18,7 +18,14 @@ HCL-Assignments/
 │   ├── README.md
 │   ├── NN_SENTIMENT_ANALYSIS.ipynb
 │   └── results/
-└── Task-02-Transformer-Summarization/
+├── Task-02-Transformer-Summarization/
+│   ├── README.md
+│   ├── Summarization_Headline_Generation.ipynb
+│   └── artifacts/
+└── Task-03-MultiAgent-JobApp/
     ├── README.md
-    ├── Summarization_Headline_Generation.ipynb
-    └── artifacts/
+    └── Job_Application_Agent/
+        ├── main.py
+        ├── requirements.txt
+        └── resume.pdf
+```
